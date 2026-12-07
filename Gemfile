@@ -18,7 +18,7 @@ gem 'dotenv', require: false
 gem 'email_typo'
 gem 'faraday'
 gem 'faraday-follow_redirects'
-gem 'google-cloud-storage', require: false
+gem 'google-cloud-storage', '>= 1.55.0', require: false
 gem 'hexapdf'
 gem 'image_processing'
 gem 'jwt'
@@ -31,7 +31,7 @@ gem 'premailer-rails'
 gem 'pretender'
 gem 'puma', require: false
 gem 'rack'
-gem 'rails', '>= 8.0.3'
+gem 'rails', '>= 8.1.3.1'
 gem 'rails_autolink'
 gem 'rails-i18n'
 gem 'rotp'
@@ -73,6 +73,6 @@ end
 
 group :test do
   gem 'capybara'
-  gem 'cuprite'
-  gem 'webmock'
+  gem 'cuprite', '>= 0.16'
+  gem 'webmock', '>= 3.25.0'
 end
